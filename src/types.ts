@@ -1,0 +1,6 @@
+export interface Idea {
+  id: number; // уникальный идентификатор (число)
+  nick: string; // никнейм автора (строка)
+  name: string; // название идеи (строка)
+  description: string; // описание идеи (строка)
+}
